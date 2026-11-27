@@ -33,6 +33,7 @@ python3 -m http.server 8000
 - [План дальнейшей разработки](docs/ROADMAP.md)
 - [Использование ИИ](docs/AI_USAGE.md)
 - [Проверка прототипа](docs/TESTING.md)
+- [Предлагаемые роли и доска задач](docs/TEAM_PLAN.md)
 - [Инструкция по прототипу](shopai-demo/README.md)
 
 ## Проект TeamProject
